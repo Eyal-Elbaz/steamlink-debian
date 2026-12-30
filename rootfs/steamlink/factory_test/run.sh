@@ -12,5 +12,5 @@ sync
 
 echo "Booting into new kernel"
 insmod /mnt/disk/boot/kexec_load.ko
-chroot /mnt/disk/ /usr/bin/kexec -l /boot/zImage --initrd /boot/initramfs-linux-steam.img --dtb /boot/berlin2cd-valve-steamlink.dtb --command-line "root=/dev/sda1 rootwait rw init=/lib/systemd/systemd console=ttyS0,115200n8 usbcore.autosuspend=-1"
+chroot /mnt/disk/ /usr/bin/kexec -l /boot/zImage --initrd /boot/initramfs-linux-steam.img --dtb /boot/berlin2cd-valve-steamlink.dtb --command-line "root=/dev/sda1 rootwait rw init=/lib/systemd/systemd console=ttyS0,115200n8 console=tty0 loglevel=8 clk_ignore_unused usbcore.autosuspend=-1"
 chroot /mnt/disk/ /usr/bin/kexec -e

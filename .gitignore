@@ -1,0 +1,12 @@
+stock_firmware/
+
+# Command Code local agent state
+.commandcode/
+
+# Build trees and large generated images/artifacts
+/linux-6.1.115/
+/kernel-6.1.115/
+/boot/
+/rootfs.tar
+/steamlink-debian.img
+/steamlink-debian.img.xz

@@ -1,0 +1,266 @@
+
+home/steam/lib/libDrivers.so:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+0004a454 <MV_VPPOBJ_SetHDMIEnable@@Base>:
+   4a454:	e92d4ff0 	push	{r4, r5, r6, r7, r8, r9, sl, fp, lr}
+   4a458:	e16fef12 	clz	lr, r2
+   4a45c:	e59fa484 	ldr	sl, [pc, #1156]	; 4a8e8 <MV_VPPOBJ_SetHDMIEnable@@Base+0x494>
+   4a460:	e24dd05c 	sub	sp, sp, #92	; 0x5c
+   4a464:	e59f3480 	ldr	r3, [pc, #1152]	; 4a8ec <MV_VPPOBJ_SetHDMIEnable@@Base+0x498>
+   4a468:	e1a0e2ae 	lsr	lr, lr, #5
+   4a46c:	e08fa00a 	add	sl, pc, sl
+   4a470:	e30fcace 	movw	ip, #64206	; 0xface
+   4a474:	e341c177 	movt	ip, #4471	; 0x1177
+   4a478:	e79a3003 	ldr	r3, [sl, r3]
+   4a47c:	e58de008 	str	lr, [sp, #8]
+   4a480:	e593e000 	ldr	lr, [r3]
+   4a484:	e15e000c 	cmp	lr, ip
+   4a488:	1a0000ed 	bne	4a844 <MV_VPPOBJ_SetHDMIEnable@@Base+0x3f0>
+   4a48c:	e3500000 	cmp	r0, #0
+   4a490:	e1a05000 	mov	r5, r0
+   4a494:	1a0000ee 	bne	4a854 <MV_VPPOBJ_SetHDMIEnable@@Base+0x400>
+   4a498:	e5934008 	ldr	r4, [r3, #8]
+   4a49c:	e3540000 	cmp	r4, #0
+   4a4a0:	0a000104 	beq	4a8b8 <MV_VPPOBJ_SetHDMIEnable@@Base+0x464>
+   4a4a4:	e3510005 	cmp	r1, #5
+   4a4a8:	8a0000e9 	bhi	4a854 <MV_VPPOBJ_SetHDMIEnable@@Base+0x400>
+   4a4ac:	e5943000 	ldr	r3, [r4]
+   4a4b0:	e3530000 	cmp	r3, #0
+   4a4b4:	0a0000e2 	beq	4a844 <MV_VPPOBJ_SetHDMIEnable@@Base+0x3f0>
+   4a4b8:	e0813181 	add	r3, r1, r1, lsl #3
+   4a4bc:	e0843203 	add	r3, r4, r3, lsl #4
+   4a4c0:	e2833c6f 	add	r3, r3, #28416	; 0x6f00
+   4a4c4:	e59370f8 	ldr	r7, [r3, #248]	; 0xf8
+   4a4c8:	e3770001 	cmn	r7, #1
+   4a4cc:	0a0000e3 	beq	4a860 <MV_VPPOBJ_SetHDMIEnable@@Base+0x40c>
+   4a4d0:	e2413003 	sub	r3, r1, #3
+   4a4d4:	e1a06002 	mov	r6, r2
+   4a4d8:	e3530001 	cmp	r3, #1
+   4a4dc:	9a000050 	bls	4a624 <MV_VPPOBJ_SetHDMIEnable@@Base+0x1d0>
+   4a4e0:	e2413001 	sub	r3, r1, #1
+   4a4e4:	e3530001 	cmp	r3, #1
+   4a4e8:	9a0000ac 	bls	4a7a0 <MV_VPPOBJ_SetHDMIEnable@@Base+0x34c>
+   4a4ec:	e59d3008 	ldr	r3, [sp, #8]
+   4a4f0:	e3530000 	cmp	r3, #0
+   4a4f4:	0a000025 	beq	4a590 <MV_VPPOBJ_SetHDMIEnable@@Base+0x13c>
+   4a4f8:	e59f33f0 	ldr	r3, [pc, #1008]	; 4a8f0 <MV_VPPOBJ_SetHDMIEnable@@Base+0x49c>
+   4a4fc:	e28d802c 	add	r8, sp, #44	; 0x2c
+   4a500:	e3a01006 	mov	r1, #6
+   4a504:	e3a02001 	mov	r2, #1
+   4a508:	e58d1020 	str	r1, [sp, #32]
+   4a50c:	e1a00008 	mov	r0, r8
+   4a510:	e58d2024 	str	r2, [sp, #36]	; 0x24
+   4a514:	e3a02002 	mov	r2, #2
+   4a518:	e79a1003 	ldr	r1, [sl, r3]
+   4a51c:	e28d3020 	add	r3, sp, #32
+   4a520:	ebff404d 	bl	1a65c <make_cmd@plt>
+   4a524:	e30131e4 	movw	r3, #4580	; 0x11e4
+   4a528:	e0050793 	mul	r5, r3, r7
+   4a52c:	e0843005 	add	r3, r4, r5
+   4a530:	e2833c4b 	add	r3, r3, #19200	; 0x4b00
+   4a534:	e59300dc 	ldr	r0, [r3, #220]	; 0xdc
+   4a538:	ebff3a68 	bl	18ee0 <MV_OSAL_Mutex_Lock@plt>
+   4a53c:	e2853dea 	add	r3, r5, #14976	; 0x3a80
+   4a540:	e2833018 	add	r3, r3, #24
+   4a544:	e1a01008 	mov	r1, r8
+   4a548:	e0845003 	add	r5, r4, r3
+   4a54c:	e1a00005 	mov	r0, r5
+   4a550:	ebff3d5f 	bl	19ad4 <cmdq_push@plt>
+   4a554:	e3500000 	cmp	r0, #0
+   4a558:	e1a00005 	mov	r0, r5
+   4a55c:	0a0000c2 	beq	4a86c <MV_VPPOBJ_SetHDMIEnable@@Base+0x418>
+   4a560:	ebff37ac 	bl	18418 <cmdq_commit@plt>
+   4a564:	e30131e4 	movw	r3, #4580	; 0x11e4
+   4a568:	e0244793 	mla	r4, r3, r7, r4
+   4a56c:	e2844c4b 	add	r4, r4, #19200	; 0x4b00
+   4a570:	e59400dc 	ldr	r0, [r4, #220]	; 0xdc
+   4a574:	ebff3b28 	bl	1921c <MV_OSAL_Mutex_Unlock@plt>
+   4a578:	e1a01006 	mov	r1, r6
+   4a57c:	e3a00000 	mov	r0, #0
+   4a580:	ebff3ec4 	bl	1a098 <MV_VPPOBJ_SetHdmiPhyPower@plt>
+   4a584:	e3a00000 	mov	r0, #0
+   4a588:	e28dd05c 	add	sp, sp, #92	; 0x5c
+   4a58c:	e8bd8ff0 	pop	{r4, r5, r6, r7, r8, r9, sl, fp, pc}
+   4a590:	e1a01002 	mov	r1, r2
+   4a594:	e28d602c 	add	r6, sp, #44	; 0x2c
+   4a598:	ebff3ebe 	bl	1a098 <MV_VPPOBJ_SetHdmiPhyPower@plt>
+   4a59c:	e59d2008 	ldr	r2, [sp, #8]
+   4a5a0:	e59f3348 	ldr	r3, [pc, #840]	; 4a8f0 <MV_VPPOBJ_SetHDMIEnable@@Base+0x49c>
+   4a5a4:	e1a00006 	mov	r0, r6
+   4a5a8:	e58d2024 	str	r2, [sp, #36]	; 0x24
+   4a5ac:	e3a02006 	mov	r2, #6
+   4a5b0:	e58d2020 	str	r2, [sp, #32]
+   4a5b4:	e3a02002 	mov	r2, #2
+   4a5b8:	e79a1003 	ldr	r1, [sl, r3]
+   4a5bc:	e28d3020 	add	r3, sp, #32
+   4a5c0:	ebff4025 	bl	1a65c <make_cmd@plt>
+   4a5c4:	e30131e4 	movw	r3, #4580	; 0x11e4
+   4a5c8:	e0050793 	mul	r5, r3, r7
+   4a5cc:	e0843005 	add	r3, r4, r5
+   4a5d0:	e2833c4b 	add	r3, r3, #19200	; 0x4b00
+   4a5d4:	e59300dc 	ldr	r0, [r3, #220]	; 0xdc
+   4a5d8:	ebff3a40 	bl	18ee0 <MV_OSAL_Mutex_Lock@plt>
+   4a5dc:	e2853dea 	add	r3, r5, #14976	; 0x3a80
+   4a5e0:	e2833018 	add	r3, r3, #24
+   4a5e4:	e1a01006 	mov	r1, r6
+   4a5e8:	e0845003 	add	r5, r4, r3
+   4a5ec:	e1a00005 	mov	r0, r5
+   4a5f0:	ebff3d37 	bl	19ad4 <cmdq_push@plt>
+   4a5f4:	e3500000 	cmp	r0, #0
+   4a5f8:	0a0000a4 	beq	4a890 <MV_VPPOBJ_SetHDMIEnable@@Base+0x43c>
+   4a5fc:	e1a00005 	mov	r0, r5
+   4a600:	ebff3784 	bl	18418 <cmdq_commit@plt>
+   4a604:	e30131e4 	movw	r3, #4580	; 0x11e4
+   4a608:	e0244793 	mla	r4, r3, r7, r4
+   4a60c:	e2844c4b 	add	r4, r4, #19200	; 0x4b00
+   4a610:	e59400dc 	ldr	r0, [r4, #220]	; 0xdc
+   4a614:	ebff3b00 	bl	1921c <MV_OSAL_Mutex_Unlock@plt>
+   4a618:	e3a00000 	mov	r0, #0
+   4a61c:	e28dd05c 	add	sp, sp, #92	; 0x5c
+   4a620:	e8bd8ff0 	pop	{r4, r5, r6, r7, r8, r9, sl, fp, pc}
+   4a624:	e30131e4 	movw	r3, #4580	; 0x11e4
+   4a628:	e58d7024 	str	r7, [sp, #36]	; 0x24
+   4a62c:	e0070793 	mul	r7, r3, r7
+   4a630:	e59d3008 	ldr	r3, [sp, #8]
+   4a634:	e0842007 	add	r2, r4, r7
+   4a638:	e58d3028 	str	r3, [sp, #40]	; 0x28
+   4a63c:	e2823de9 	add	r3, r2, #14912	; 0x3a40
+   4a640:	e2833008 	add	r3, r3, #8
+   4a644:	e5933004 	ldr	r3, [r3, #4]
+   4a648:	e3530000 	cmp	r3, #0
+   4a64c:	daffffcc 	ble	4a584 <MV_VPPOBJ_SetHDMIEnable@@Base+0x130>
+   4a650:	e2873de9 	add	r3, r7, #14912	; 0x3a40
+   4a654:	e58d201c 	str	r2, [sp, #28]
+   4a658:	e283300c 	add	r3, r3, #12
+   4a65c:	e2822c4b 	add	r2, r2, #19200	; 0x4b00
+   4a660:	e2871dea 	add	r1, r7, #14976	; 0x3a80
+   4a664:	e0843003 	add	r3, r4, r3
+   4a668:	e28220d8 	add	r2, r2, #216	; 0xd8
+   4a66c:	e58d3014 	str	r3, [sp, #20]
+   4a670:	e58d2004 	str	r2, [sp, #4]
+   4a674:	e2813018 	add	r3, r1, #24
+   4a678:	e58d0018 	str	r0, [sp, #24]
+   4a67c:	e58d3010 	str	r3, [sp, #16]
+   4a680:	e59d3014 	ldr	r3, [sp, #20]
+   4a684:	e5b38004 	ldr	r8, [r3, #4]!
+   4a688:	e58d3014 	str	r3, [sp, #20]
+   4a68c:	e1a03088 	lsl	r3, r8, #1
+   4a690:	e0836008 	add	r6, r3, r8
+   4a694:	e58d300c 	str	r3, [sp, #12]
+   4a698:	e0686186 	rsb	r6, r8, r6, lsl #3
+   4a69c:	e1a06186 	lsl	r6, r6, #3
+   4a6a0:	e0843006 	add	r3, r4, r6
+   4a6a4:	e2833dd2 	add	r3, r3, #13440	; 0x3480
+   4a6a8:	e2833018 	add	r3, r3, #24
+   4a6ac:	e5933000 	ldr	r3, [r3]
+   4a6b0:	e3530000 	cmp	r3, #0
+   4a6b4:	da00002f 	ble	4a778 <MV_VPPOBJ_SetHDMIEnable@@Base+0x324>
+   4a6b8:	e2866dd2 	add	r6, r6, #13440	; 0x3480
+   4a6bc:	e28d902c 	add	r9, sp, #44	; 0x2c
+   4a6c0:	e2866018 	add	r6, r6, #24
+   4a6c4:	e3a05000 	mov	r5, #0
+   4a6c8:	e0846006 	add	r6, r4, r6
+   4a6cc:	e59d1010 	ldr	r1, [sp, #16]
+   4a6d0:	e28d3058 	add	r3, sp, #88	; 0x58
+   4a6d4:	e59fe218 	ldr	lr, [pc, #536]	; 4a8f4 <MV_VPPOBJ_SetHDMIEnable@@Base+0x4a0>
+   4a6d8:	e3a02003 	mov	r2, #3
+   4a6dc:	e0847001 	add	r7, r4, r1
+   4a6e0:	e5b61004 	ldr	r1, [r6, #4]!
+   4a6e4:	e1a00009 	mov	r0, r9
+   4a6e8:	e2855001 	add	r5, r5, #1
+   4a6ec:	e061c181 	rsb	ip, r1, r1, lsl #3
+   4a6f0:	e06cc20c 	rsb	ip, ip, ip, lsl #4
+   4a6f4:	e084c20c 	add	ip, r4, ip, lsl #4
+   4a6f8:	e59cb008 	ldr	fp, [ip, #8]
+   4a6fc:	e35b0000 	cmp	fp, #0
+   4a700:	1a000003 	bne	4a714 <MV_VPPOBJ_SetHDMIEnable@@Base+0x2c0>
+   4a704:	e59cc234 	ldr	ip, [ip, #564]	; 0x234
+   4a708:	e59db008 	ldr	fp, [sp, #8]
+   4a70c:	e15c000b 	cmp	ip, fp
+   4a710:	0a00000f 	beq	4a754 <MV_VPPOBJ_SetHDMIEnable@@Base+0x300>
+   4a714:	e5231038 	str	r1, [r3, #-56]!	; 0xffffffc8
+   4a718:	e79a100e 	ldr	r1, [sl, lr]
+   4a71c:	ebff3fce 	bl	1a65c <make_cmd@plt>
+   4a720:	e59d3004 	ldr	r3, [sp, #4]
+   4a724:	e5930004 	ldr	r0, [r3, #4]
+   4a728:	ebff39ec 	bl	18ee0 <MV_OSAL_Mutex_Lock@plt>
+   4a72c:	e1a00007 	mov	r0, r7
+   4a730:	e1a01009 	mov	r1, r9
+   4a734:	ebff3ce6 	bl	19ad4 <cmdq_push@plt>
+   4a738:	e250b000 	subs	fp, r0, #0
+   4a73c:	e1a00007 	mov	r0, r7
+   4a740:	0a000035 	beq	4a81c <MV_VPPOBJ_SetHDMIEnable@@Base+0x3c8>
+   4a744:	ebff3733 	bl	18418 <cmdq_commit@plt>
+   4a748:	e59d3004 	ldr	r3, [sp, #4]
+   4a74c:	e5930004 	ldr	r0, [r3, #4]
+   4a750:	ebff3ab1 	bl	1921c <MV_OSAL_Mutex_Unlock@plt>
+   4a754:	e59d300c 	ldr	r3, [sp, #12]
+   4a758:	e0833008 	add	r3, r3, r8
+   4a75c:	e0683183 	rsb	r3, r8, r3, lsl #3
+   4a760:	e0843183 	add	r3, r4, r3, lsl #3
+   4a764:	e2833dd2 	add	r3, r3, #13440	; 0x3480
+   4a768:	e2833018 	add	r3, r3, #24
+   4a76c:	e5933000 	ldr	r3, [r3]
+   4a770:	e1530005 	cmp	r3, r5
+   4a774:	caffffd4 	bgt	4a6cc <MV_VPPOBJ_SetHDMIEnable@@Base+0x278>
+   4a778:	e59d301c 	ldr	r3, [sp, #28]
+   4a77c:	e59d2018 	ldr	r2, [sp, #24]
+   4a780:	e2833de9 	add	r3, r3, #14912	; 0x3a40
+   4a784:	e2833008 	add	r3, r3, #8
+   4a788:	e2822001 	add	r2, r2, #1
+   4a78c:	e58d2018 	str	r2, [sp, #24]
+   4a790:	e5933004 	ldr	r3, [r3, #4]
+   4a794:	e1530002 	cmp	r3, r2
+   4a798:	caffffb8 	bgt	4a680 <MV_VPPOBJ_SetHDMIEnable@@Base+0x22c>
+   4a79c:	eaffff78 	b	4a584 <MV_VPPOBJ_SetHDMIEnable@@Base+0x130>
+   4a7a0:	e59d2008 	ldr	r2, [sp, #8]
+   4a7a4:	e28d802c 	add	r8, sp, #44	; 0x2c
+   4a7a8:	e59f3148 	ldr	r3, [pc, #328]	; 4a8f8 <MV_VPPOBJ_SetHDMIEnable@@Base+0x4a4>
+   4a7ac:	e58d1024 	str	r1, [sp, #36]	; 0x24
+   4a7b0:	e1a00008 	mov	r0, r8
+   4a7b4:	e58d2020 	str	r2, [sp, #32]
+   4a7b8:	e3a02002 	mov	r2, #2
+   4a7bc:	e79a1003 	ldr	r1, [sl, r3]
+   4a7c0:	e28d3020 	add	r3, sp, #32
+   4a7c4:	ebff3fa4 	bl	1a65c <make_cmd@plt>
+   4a7c8:	e30131e4 	movw	r3, #4580	; 0x11e4
+   4a7cc:	e0070793 	mul	r7, r3, r7
+   4a7d0:	e0846007 	add	r6, r4, r7
+   4a7d4:	e2866c4b 	add	r6, r6, #19200	; 0x4b00
+   4a7d8:	e28660d8 	add	r6, r6, #216	; 0xd8
+   4a7dc:	e5960004 	ldr	r0, [r6, #4]
+   4a7e0:	ebff39be 	bl	18ee0 <MV_OSAL_Mutex_Lock@plt>
+   4a7e4:	e2873dea 	add	r3, r7, #14976	; 0x3a80
+   4a7e8:	e2833018 	add	r3, r3, #24
+   4a7ec:	e1a01008 	mov	r1, r8
+   4a7f0:	e0844003 	add	r4, r4, r3
+   4a7f4:	e1a00004 	mov	r0, r4
+   4a7f8:	ebff3cb5 	bl	19ad4 <cmdq_push@plt>
+   4a7fc:	e2507000 	subs	r7, r0, #0
+   4a800:	e1a00004 	mov	r0, r4
+   4a804:	0a00002e 	beq	4a8c4 <MV_VPPOBJ_SetHDMIEnable@@Base+0x470>
+   4a808:	ebff3702 	bl	18418 <cmdq_commit@plt>
+   4a80c:	e5960004 	ldr	r0, [r6, #4]
+   4a810:	ebff3a81 	bl	1921c <MV_OSAL_Mutex_Unlock@plt>
+   4a814:	e1a00005 	mov	r0, r5
+   4a818:	eaffff5a 	b	4a588 <MV_VPPOBJ_SetHDMIEnable@@Base+0x134>
+   4a81c:	ebff3ef2 	bl	1a3ec <cmdq_uncommit@plt>
+   4a820:	e59f00d4 	ldr	r0, [pc, #212]	; 4a8fc <MV_VPPOBJ_SetHDMIEnable@@Base+0x4a8>
+   4a824:	e1a0200b 	mov	r2, fp
+   4a828:	e30210ed 	movw	r1, #8429	; 0x20ed
+   4a82c:	e08f0000 	add	r0, pc, r0
+   4a830:	ebff35d2 	bl	17f80 <t_Assert@plt>
+   4a834:	e3a00007 	mov	r0, #7
+   4a838:	e3480200 	movt	r0, #33280	; 0x8200
+   4a83c:	e28dd05c 	add	sp, sp, #92	; 0x5c
+   4a840:	e8bd8ff0 	pop	{r4, r5, r6, r7, r8, r9, sl, fp, pc}
+   4a844:	e3a00006 	mov	r0, #6
+   4a848:	e3480200 	movt	r0, #33280	; 0x8200
+   4a84c:	e28dd05c 	add	sp, sp, #92	; 0x5c
+   4a850:	e8bd8ff0 	pop	{r4, r5, r6, r7, r8, r9, sl, fp, pc}
+   4a854:	e3a00002 	mov	r0, #2
+   4a858:	e3480200 	movt	r0, #33280	; 0x8200
+   4a85c:	eaffff49 	b	4a588 <MV_VPPOBJ_SetHDMIEnable@@Base+0x134>
