@@ -1,0 +1,16 @@
+[Unit]
+Description=Steam Link display and HDMI audio (after a late kexec hand-over)
+Documentation=file:///steamlink/factory_test/late-kexec.sh
+ConditionKernelCommandLine=steamlink.handoff=late
+DefaultDependencies=no
+After=systemd-modules-load.service
+Before=sysinit.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/modprobe steamlink_drm
+ExecStart=-/usr/sbin/modprobe snd_steamlink_hdmi
+RemainAfterExit=yes
+
+[Install]
+WantedBy=sysinit.target
